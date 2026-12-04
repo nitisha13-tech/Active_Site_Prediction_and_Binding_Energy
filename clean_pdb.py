@@ -1,3 +1,4 @@
+#This_code_clean_the_PDB
 def clean(input_pdb):
     
     import MDAnalysis as mda
